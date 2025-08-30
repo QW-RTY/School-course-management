@@ -1,0 +1,16 @@
+<h2>➕ Add New Course</h2>
+<form (submit)="addCourse()">
+  <label>Name:</label>
+  <input [(ngModel)]="course.name" name="name" required /><br />
+
+  <label>Description:</label>
+  <input [(ngModel)]="course.description" name="description" required /><br />
+
+  <label>Duration:</label>
+  <input [(ngModel)]="course.duration" name="duration" required /><br />
+
+  <label>Teacher:</label>
+  <input [(ngModel)]="course.teacher" name="teacher" required /><br /><br />
+
+  <button type="submit">Add Course</button>
+</form>
